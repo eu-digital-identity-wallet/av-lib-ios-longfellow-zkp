@@ -1,5 +1,5 @@
 {
-  "originHash" : "9f723c5b60db0263e7d6f5bc163302f955a14c1a628f8fd3646ddd25b9cf9f0c",
+  "originHash" : "b9bca120b5b46acb07c84f44248881af7bcfbf9a0bfa53276b5bd4880bfb469a",
   "pins" : [
     {
       "identity" : "eudi-lib-ios-iso18013-data-model",
@@ -67,7 +67,7 @@
     {
       "identity" : "swiftcbor",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/niscy-eudiw/SwiftCBOR.git",
+      "location" : "https://github.com/eu-digital-identity-wallet/SwiftCBOR.git",
       "state" : {
         "revision" : "89360f74e895effa3b65e5e2f2c1e359160f8b69",
         "version" : "0.7.0"
