@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/apple/swift-collections.git", from: "1.7.3"),
         .package(url: "https://github.com/apple/swift-certificates.git", from: "1.19.0"),
-        .package(url: "https://github.com/niscy-eudiw/SwiftCBOR.git", from: "0.6.5"),
+        .package(url: "https://github.com/eu-digital-identity-wallet/SwiftCBOR.git", from: "0.7.0"),
 		.package(url: "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-iso18013-data-model.git", from: "1.0.0"),
     ],
     targets: [
